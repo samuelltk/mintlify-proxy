@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/(.*)",
-      "destination": "aaa-418ef7e6.mintlify.app/$1"
+      "destination": "https://aaa-418ef7e6.mintlify.app/$1"
     }
   ]
 }
